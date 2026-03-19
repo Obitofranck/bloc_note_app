@@ -1,0 +1,33 @@
+name: bloc_note_app
+description: Application de bloc-notes avec SQLite
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 📦 SQLite : pour stocker les bloc-notes localement
+  sqflite: ^2.3.0
+
+  # 📦 Path : pour trouver l'emplacement de la base de données sur le téléphone
+  path: ^1.8.3
+
+  # 📦 Icônes Material supplémentaires
+  cupertino_icons: ^1.0.6
+
+  # 📦 Intl : pour formater les dates en français
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
